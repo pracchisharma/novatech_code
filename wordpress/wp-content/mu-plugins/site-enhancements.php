@@ -43,14 +43,21 @@ add_action(
 				if (href === '#') {
 					e.preventDefault();
 					window.scrollTo({ top: 0, behavior: 'smooth' });
-					return;
+				} else {
+					var targetId = href.slice(1);
+					var target = document.getElementById(targetId);
+					if (target) {
+						e.preventDefault();
+						target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+					}
 				}
 
-				var targetId = href.slice(1);
-				var target = document.getElementById(targetId);
-				if (target) {
-					e.preventDefault();
-					target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+				if (link.classList.contains('hfe-menu-item')) {
+					var items = document.querySelectorAll('.hfe-nav-menu .hfe-menu-item');
+					for (var j = 0; j < items.length; j++) {
+						items[j].classList.remove('nt-nav-active');
+					}
+					link.classList.add('nt-nav-active');
 				}
 			});
 		})();
