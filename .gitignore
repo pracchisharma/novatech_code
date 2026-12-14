@@ -1,0 +1,16 @@
+# Stock XAMPP boilerplate files (not part of the WordPress project)
+/dashboard/
+/img/
+/webalizer/
+/xampp/
+/applications.html
+/bitnami.css
+/favicon.ico
+/index.php
+
+# Separate static GitHub Pages preview repository
+/github-pages/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
