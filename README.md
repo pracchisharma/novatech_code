@@ -3,7 +3,7 @@
 A corporate/IT-services WordPress website (**Prachi website / NovaTech Solutions**) built with **Astra**, **Elementor**, **Ultimate Addons for Elementor (UAE)**, and **Formidable Forms**.
 
 > **Live Preview:**  
-> For live preview of this website, visit https://github.com/pracchisharma/novatech_preview (and `https://pracchisharma.github.io/novatech_preview/` if GitHub Pages is enabled, or open `github-pages/index.html` locally without PHP/MySQL).
+> For live preview of this website, visit https://pracchisharma.github.io/novatech_preview/ (and `https://pracchisharma.github.io/novatech_preview/` if GitHub Pages is enabled, or open `github-pages/index.html` locally without PHP/MySQL).
 
 ---
 
